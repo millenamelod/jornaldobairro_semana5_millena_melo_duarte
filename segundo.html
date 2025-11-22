@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Calendário Esportivo - Outubro</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f5f5f5;
+        }
+
+        header {
+            background-color: #f2a8a8;
+            color: black;
+            text-align: center;
+            padding: 30px 10px;
+            animation: fadeIn 1.8s ease;
+            position: relative;  
+            overflow: hidden;
+         }
+
+       header::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -120%;
+            width: 60%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.45);
+            filter: blur(18px);
+            animation: brilhoHeader 6s infinite;
+         }
+
+        @keyframes brilhoHeader {
+            0% { left: -120%; }
+           50% { left: 120%; }
+          100% { left: 120%; }
+}
+
+
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            font-size: 18px;
+        }
+
+        .voltar {
+            display: inline-block;
+            margin: 15px;
+            text-decoration: none;
+            background-color: #ff7b00;
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-weight: bold;
+            color: white;
+        }
+
+        .voltar:hover {
+            background-color: #e96d00;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 20px auto;
+            background: white;
+            padding: 20px 30px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        article p {
+            font-size: 16px;
+            line-height: 1.5;
+        }
+
+        .calendario {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 8px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .dia, .dia-num, .vazio {
+            padding: 15px;
+            border: 1px solid #ccc;
+            min-height: 80px;
+            background: #fafafa;
+            font-size: 15px;
+            border-radius: 5px;
+        }
+
+        .dia {
+            background: #d7d7d7;
+            font-weight: bold;
+        }
+
+        .evento {
+            background: #ffe9c4;
+            border-color: #e4b56f;
+        }
+
+        .evento span {
+            display: block;
+            margin-top: 6px;
+            font-size: 12px;
+            color: #8a5a1c;
+        }
+
+       footer {
+           background-color: #f2a8a8;
+           color: black;
+           text-align: center;
+           padding: 30px;
+           margin-top: 40px;
+           position: relative;
+           overflow: hidden;
+           min-height: 80px;
+}
+
+       footer::after {
+           content: "";
+           position: absolute;
+           top: 0;
+           left: -100%;
+           width: 60%;
+           height: 100%;
+           background: rgba(255, 255, 255, 0.45);
+           filter: blur(15px);
+           animation: brilho 6s infinite;
+}
+
+      @keyframes brilho {
+          0% { left: -100%; }
+         50% { left: 100%; }
+        100% { left: 100%; }
+}
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Jornal do São Joaquim</h1>
+        <p>Calendário Esportivo de Outubro</p>
+    </header>
+
+    <a href="index.html" class="voltar">← Voltar ao jornal</a>
+
+    <main>
+        <article>
+            <h2>Atividades Esportivas do Mês</h2>
+            <p>
+                A programação esportiva do mês inclui aulas abertas, torneios amistosos e atividades recreativas voltadas à comunidade, 
+                oferecendo opções para diferentes faixas etárias e promovendo a participação dos moradores em iniciativas
+                que incentivam a prática esportiva e o convívio social.
+            </p>
+        </article>
+
+        <section class="calendario">
+            <h2>Calendário de Outubro</h2>
+
+            <div class="grid">
+                <div class="dia"><strong>Dom</strong></div>
+                <div class="dia"><strong>Seg</strong></div>
+                <div class="dia"><strong>Ter</strong></div>
+                <div class="dia"><strong>Qua</strong></div>
+                <div class="dia"><strong>Qui</strong></div>
+                <div class="dia"><strong>Sex</strong></div>
+                <div class="dia"><strong>Sáb</strong></div>
+
+                <!-- Semana 1 -->
+                <div class="vazio"></div>
+                <div class="vazio"></div>
+                <div class="dia-num">1</div>
+                <div class="dia-num evento">2<br><span>Aula de alongamento</span></div>
+                <div class="dia-num">3</div>
+                <div class="dia-num evento">4<br><span>Torneio infantil</span></div>
+                <div class="dia-num">5</div>
+
+                <!-- Semana 2 -->
+                <div class="dia-num">6</div>
+                <div class="dia-num evento">7<br><span>Aula de dança</span></div>
+                <div class="dia-num">8</div>
+                <div class="dia-num evento">9<br><span>Corrida noturna</span></div>
+                <div class="dia-num">10</div>
+                <div class="dia-num evento">11<br><span>Futebol feminino</span></div>
+                <div class="dia-num">12</div>
+
+                <!-- Semana 3 -->
+                <div class="dia-num evento">13<br><span>Caminhada coletiva</span></div>
+                <div class="dia-num">14</div>
+                <div class="dia-num">15</div>
+                <div class="dia-num evento">16<br><span>Treino funcional</span></div>
+                <div class="dia-num">17</div>
+                <div class="dia-num evento">18<br><span>Festival esportivo</span></div>
+                <div class="dia-num">19</div>
+
+                <!-- Semana 4 -->
+                <div class="dia-num">20</div>
+                <div class="dia-num">21</div>
+                <div class="dia-num evento">22<br><span>Vôlei na praça</span></div>
+                <div class="dia-num">23</div>
+                <div class="dia-num">24</div>
+                <div class="dia-num evento">25<br><span>Aula de yoga</span></div>
+                <div class="dia-num">26</div>
+
+                <!-- Semana 5 -->
+                <div class="dia-num evento">27<br><span>Pedalada urbana</span></div>
+                <div class="dia-num">28</div>
+                <div class="dia-num">29</div>
+                <div class="dia-num evento">30<br><span>Torneio de futsal</span></div>
+                <div class="dia-num">31</div>
+                <div class="vazio"></div>
+                <div class="vazio"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>
+            Jornal do São Joaquim © 2025<br>
+            Rua das Madres, 444 — Contato: equipejornalismo@saoj.com<br>
+            Por Millena Melo Duarte.
+        </p>
+    </footer>
+
+</body>
+</html>
